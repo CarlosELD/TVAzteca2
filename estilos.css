@@ -7,7 +7,7 @@
     
     body {
       font-family: 'Montserrat', sans-serif;
-      background: #f8f9fa;
+      background: white;
       color: black;
       line-height: 1.6;
     }
@@ -143,7 +143,7 @@
     
     .cards {
       padding: 3rem 2rem;
-      background: #f8f9fa;
+      background: white;
     }
     
     .cards:nth-child(even) {
