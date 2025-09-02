@@ -1,0 +1,104 @@
+* { 
+  margin: 0; 
+  padding: 0; 
+  box-sizing: border-box; 
+}
+body {
+  font-family: 'Roboto', sans-serif;
+  background: #F5F5F5;
+  color: #212121;
+  line-height: 1.6;
+}
+header {
+  background: #6A1B9A;
+  color: #fff;
+  padding: 1rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+header .logo {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+header nav ul {
+  display: flex;
+  list-style: none;
+}
+header nav ul li {
+  margin-left: 20px;
+}
+header nav ul li a {
+  color: #fff;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+header nav ul li a:hover {
+  color: #FFC107;
+}
+.hero {
+  padding: 2rem;
+  background: #fff;
+}
+.hero h1 {
+  font-family: 'Montserrat', sans-serif;
+  margin-bottom: 1rem;
+}
+.hero-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+.hero-grid article {
+  background: #F5F5F5;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+.hero-grid img {
+  width: 100%;
+  display: block;
+}
+.hero-grid h2 {
+  padding: 0.5rem;
+  font-size: 1rem;
+}
+.cards {
+  padding: 2rem;
+}
+.cards h2 {
+  margin-bottom: 1rem;
+  color: #D81B60;
+}
+.card-grid {
+  display: flex;
+  gap: 20px;
+}
+.card {
+  background: #fff;
+  padding: 1rem;
+  border-radius: 8px;
+  flex: 1;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+.card img {
+  width: 100%;
+  border-radius: 5px;
+  margin-bottom: 10px;
+}
+footer {
+  background: #212121;
+  color: #fff;
+  text-align: center;
+  padding: 1rem;
+  margin-top: 2rem;
+}
+footer .socials i {
+  margin: 0 10px;
+  cursor: pointer;
+  transition: color 0.3s;
+}
+footer .socials i:hover {
+  color: #FFC107;
+}
